@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Zeke Du Bois · Full-stack engineer</title>
+  <meta name="description" content="Zeke Du Bois is a full-stack engineer who builds safe, useful AI tools. Former sole engineer at Persevere, where he built an AI tutor with human-in-the-loop moderation for 500+ students.">
+  <link rel="canonical" href="https://zdubois.dev/">
+  <meta name="theme-color" content="#0f1117">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Zeke Du Bois · Full-stack engineer">
+  <meta property="og:description" content="Full-stack engineer building safe, useful AI tools.">
+  <meta property="og:url" content="https://zdubois.dev/">
+  <meta property="og:image" content="https://zdubois.dev/assets/img/pbr-channel-packer.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/site.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Zeke Du Bois",
+    "jobTitle": "Full-stack engineer",
+    "url": "https://zdubois.dev/",
+    "sameAs": ["https://github.com/zdub0is", "https://www.linkedin.com/in/zeke-d-2a15b211a/"]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top" aria-label="Zeke Du Bois, back to top">
+        <span class="brand-mark" aria-hidden="true">✦</span> zdubois<span class="brand-dim">.dev</span>
+      </a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav id="site-nav" class="site-nav" aria-label="Main">
+        <a href="#work">Work</a>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact" class="nav-cta">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section id="top" class="hero">
+      <div class="wrap">
+        <p class="eyebrow">Full-stack engineer · Applied AI</p>
+        <h1>Zeke Du Bois</h1>
+        <p class="lede">I build safe, useful AI tools for people who can't afford for them to go wrong.</p>
+        <p class="hero-body">
+          For two years I was the only engineer at Persevere, a nonprofit that teaches coding inside
+          correctional facilities in 13 states. I built its AI tutor, the moderation layer that kept it
+          on track, and the offline learning platform that 500+ students used without internet access.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#work">See my work</a>
+          <a class="btn" href="#contact">Get in touch</a>
+          <a class="btn btn-ghost" href="https://github.com/zdub0is" rel="noopener">GitHub</a>
+        </div>
+        <p class="availability"><span class="dot" aria-hidden="true"></span> Open to remote full-stack, applied AI and AI trust &amp; safety roles. Based in Arizona.</p>
+      </div>
+    </section>
+
+    <!-- Featured work -->
+    <section id="work" class="section">
+      <div class="wrap">
+        <h2 class="section-title">Featured work</h2>
+
+        <article class="case">
+          <div class="case-head">
+            <p class="eyebrow">Persevere · 2024 – 2026</p>
+            <h3>An AI tutor with a human in the loop</h3>
+            <p class="case-summary">
+              Students in correctional facilities have no general internet, so they can't search for help when
+              they get stuck. I built an on-demand tutor on the OpenAI API, connected to the learning platform's
+              database so it knew what each student was working on.
+            </p>
+          </div>
+          <div class="case-grid">
+            <div>
+              <h4>The hard part: keeping it safe</h4>
+              <p>
+                I designed a moderation and jailbreak-detection layer that flagged unsafe or off-topic exchanges.
+                Instructors reviewed flags in a console where they could resolve, warn on, or edit a message.
+              </p>
+            </div>
+            <div>
+              <h4>Scale</h4>
+              <p>Served over 500 students across facilities with strict, facility-specific network rules.</p>
+            </div>
+            <div>
+              <h4>Stack</h4>
+              <ul class="tags">
+                <li>OpenAI API</li><li>Node.js</li><li>React</li><li>TypeScript</li><li>MongoDB</li>
+              </ul>
+            </div>
+          </div>
+          <p class="case-note">The codebase is private. I'm glad to walk through the design in an interview.</p>
+        </article>
+
+        <div class="mini-cases">
+          <article class="mini">
+            <h3>Offline freeCodeCamp for 25 facilities</h3>
+            <p>Forked and adapted freeCodeCamp, reworking its networking to meet each Department of Corrections' security rules and contract standards.</p>
+          </article>
+          <article class="mini">
+            <h3>Single sign-on into Canvas</h3>
+            <p>Built a SAML identity provider so students signed into Canvas with their existing login, plus a sync that shared curated Google Drive course files without opening the internet.</p>
+          </article>
+          <article class="mini">
+            <h3>Incident response and migration</h3>
+            <p>After a security incident, traced how the intruder got in, then moved production off the compromised server to DigitalOcean with firewall-level restrictions.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="section section-alt">
+      <div class="wrap">
+        <h2 class="section-title">Projects</h2>
+        <div class="projects">
+
+          <article class="project project-wide">
+            <a class="project-shot" href="https://pbr-channel-packer.vercel.app" rel="noopener" tabindex="-1" aria-hidden="true">
+              <img src="assets/img/pbr-channel-packer.png" width="1440" height="900" loading="lazy"
+                   alt="">
+            </a>
+            <div class="project-body">
+              <h3>PBR Channel Packer</h3>
+              <p>A browser tool for game artists: pack separate texture maps into Unreal, Unity or glTF layouts, check each channel, and preview the material live on a 3D model. Everything runs client-side.</p>
+              <ul class="tags"><li>React 19</li><li>TypeScript</li><li>three.js</li><li>React Three Fiber</li><li>Vite</li></ul>
+              <p class="links">
+                <a href="https://pbr-channel-packer.vercel.app" rel="noopener">Live demo</a>
+                <a href="https://github.com/zdub0is/pbr-channel-packer" rel="noopener">Code</a>
+              </p>
+            </div>
+          </article>
+
+          <article class="project">
+            <div class="project-body">
+              <p class="project-kicker">Teaching tool</p>
+              <h3>Chai Assertion Playground</h3>
+              <p>Thirteen levels for learning to write tests, with a Monaco editor that runs real Chai and Mocha in the browser. Grew out of teaching testing to my students.</p>
+              <ul class="tags"><li>React</li><li>TypeScript</li><li>Monaco</li><li>Mocha / Chai</li></ul>
+              <p class="links"><a href="https://github.com/zdub0is/chai-lab" rel="noopener">Code</a></p>
+            </div>
+          </article>
+
+          <article class="project">
+            <div class="project-body">
+              <p class="project-kicker">In progress</p>
+              <h3>ADHD Productivity App</h3>
+              <p>A self-hosted daily planner with mood and energy check-ins. A Go API on Postgres today, with a Python recommendation service planned. Decisions are written up as ADRs.</p>
+              <ul class="tags"><li>Go</li><li>PostgreSQL</li><li>Docker</li><li>Raspberry Pi</li></ul>
+              <p class="links"><a href="https://github.com/zdub0is/adhd-productivity-app" rel="noopener">Code</a></p>
+            </div>
+          </article>
+
+          <article class="project">
+            <div class="project-body">
+              <p class="project-kicker">In progress</p>
+              <h3>Slop or Not</h3>
+              <p>A living-room party game for practicing how to spot AI-made content. The TV shows a picture, song or page, everyone votes on their phone, and each round ends with a "how to tell" tip.</p>
+              <ul class="tags"><li>Node.js</li><li>WebSockets</li><li>Vanilla JS</li></ul>
+            </div>
+          </article>
+
+          <article class="project">
+            <div class="project-body">
+              <p class="project-kicker">Long-running hobby</p>
+              <h3>Second Life systems</h3>
+              <p>Years of building in Second Life: event-driven LSL scripts, RLV systems, linkset-data storage, and mesh and PBR material pipelines from Blender to upload.</p>
+              <ul class="tags"><li>LSL</li><li>RLV</li><li>Blender</li></ul>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section id="experience" class="section">
+      <div class="wrap">
+        <h2 class="section-title">Experience</h2>
+        <ol class="timeline">
+          <li>
+            <div class="tl-when">Sept 2024 – July 2026</div>
+            <div class="tl-what">
+              <h3>Applications Engineer <span class="tl-org">· Persevere (remote)</span></h3>
+              <p>Sole engineer. Owned architecture, development, deployment, security and incident response for every production system, plus the public WordPress site.</p>
+            </div>
+          </li>
+          <li>
+            <div class="tl-when">Jan 2024 – Sept 2024</div>
+            <div class="tl-what">
+              <h3>Instructor <span class="tl-org">· Persevere</span></h3>
+              <p>Taught full-stack web development (HTML, CSS, JavaScript, React, Node.js) to cohorts of 20, and adapted the curriculum for classrooms with no internet.</p>
+            </div>
+          </li>
+          <li>
+            <div class="tl-when">Oct 2022 – Dec 2023</div>
+            <div class="tl-what">
+              <h3>Teaching Assistant <span class="tl-org">· Persevere</span></h3>
+              <p>Helped cohorts of 10 debug without internet or standard tools, and started building the website and internal tools in mid-2023.</p>
+            </div>
+          </li>
+          <li>
+            <div class="tl-when">Mar 2023</div>
+            <div class="tl-what">
+              <h3>Full Stack Development Certification <span class="tl-org">· freeCodeCamp</span></h3>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="section section-alt">
+      <div class="wrap">
+        <h2 class="section-title">Skills</h2>
+        <dl class="skills">
+          <div><dt>Languages</dt><dd>JavaScript, TypeScript, Python, HTML, CSS, Go, LSL</dd></div>
+          <div><dt>Frontend</dt><dd>React, Tailwind, Redux, three.js</dd></div>
+          <div><dt>Backend</dt><dd>Node.js, Express, Fastify, MongoDB, PostgreSQL</dd></div>
+          <div><dt>AI and LLMs</dt><dd>OpenAI API, prompt design, content moderation, jailbreak detection, human-in-the-loop review</dd></div>
+          <div><dt>Infrastructure</dt><dd>Linux, Docker, Nginx, DigitalOcean, Git, WordPress</dd></div>
+          <div><dt>Integrations</dt><dd>SAML single sign-on, Canvas LMS, Google Drive API</dd></div>
+          <div><dt>Security</dt><dd>Incident response, forensics, firewall configuration, server hardening</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section contact">
+      <div class="wrap">
+        <h2 class="section-title">Let's talk</h2>
+        <p class="lede">I'm looking for my next role. The quickest way to reach me is email.</p>
+        <ul class="contact-links">
+          <li><a class="btn btn-primary" href="mailto:az.duboiz@gmail.com">az.duboiz@gmail.com</a></li>
+          <li><a class="btn" href="https://www.linkedin.com/in/zeke-d-2a15b211a/" rel="noopener">LinkedIn</a></li>
+          <li><a class="btn" href="https://github.com/zdub0is" rel="noopener">GitHub</a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>© <span id="year">2026</span> Zeke Du Bois · Plain HTML and CSS, hosted on GitHub Pages.</p>
+    </div>
+  </footer>
+
+  <script src="assets/js/site.js" defer></script>
+</body>
+</html>
