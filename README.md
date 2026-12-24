@@ -3,8 +3,8 @@
 Zeke Du Bois's portfolio site. Plain HTML, CSS and a few lines of JavaScript, so there's no build step: what's in the repo is what GitHub Pages serves.
 
 - `index.html`: the whole site, one page with sections.
-- `assets/css/site.css`: styles, with dark and light themes that follow the visitor's system setting.
-- `assets/js/site.js`: the mobile menu and the footer year. The page works without it.
+- `assets/css/site.css`: styles. Light and dark themes follow the visitor's system setting, and the header button lets them pick one.
+- `assets/js/site.js`: the theme button, the mobile menu and the footer year. The page works without it.
 - `404.html`: shown for any missing page.
 - `CNAME`: tells GitHub Pages to serve the site at zdubois.dev.
 

@@ -4,16 +4,24 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Zeke Du Bois · Full-stack engineer</title>
-  <meta name="description" content="Zeke Du Bois is a full-stack engineer who builds safe, useful AI tools. Former sole engineer at Persevere, where he built an AI tutor with human-in-the-loop moderation for 500+ students.">
+  <meta name="description" content="Zeke Du Bois, full-stack engineer. Former sole engineer at Persevere, where he built an AI tutor with instructor review and an offline learning platform for 500+ students.">
   <link rel="canonical" href="https://zdubois.dev/">
-  <meta name="theme-color" content="#0f1117">
+  <meta name="theme-color" content="#fbf8f7" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#141011" media="(prefers-color-scheme: dark)">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Zeke Du Bois · Full-stack engineer">
-  <meta property="og:description" content="Full-stack engineer building safe, useful AI tools.">
+  <meta property="og:description" content="Full-stack engineer. AI tutor, moderation and offline platforms for a nonprofit in 13 states.">
   <meta property="og:url" content="https://zdubois.dev/">
   <meta property="og:image" content="https://zdubois.dev/assets/img/pbr-channel-packer.png">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <script>
+    // Apply a saved theme before the page paints, so there's no flash.
+    try { var t = localStorage.getItem('theme'); if (t === 'light' || t === 'dark') document.documentElement.dataset.theme = t; } catch (e) {}
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/site.css">
   <script type="application/ld+json">
   {
@@ -31,67 +39,63 @@
 
   <header class="site-header">
     <div class="wrap header-inner">
-      <a class="brand" href="#top" aria-label="Zeke Du Bois, back to top">
-        <span class="brand-mark" aria-hidden="true">✦</span> zdubois<span class="brand-dim">.dev</span>
-      </a>
-      <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
-      <nav id="site-nav" class="site-nav" aria-label="Main">
-        <a href="#work">Work</a>
-        <a href="#projects">Projects</a>
-        <a href="#experience">Experience</a>
-        <a href="#skills">Skills</a>
-        <a href="#contact" class="nav-cta">Contact</a>
-      </nav>
+      <a class="brand" href="#top">Zeke Du Bois</a>
+      <div class="header-tools">
+        <nav id="site-nav" class="site-nav" aria-label="Main">
+          <a href="#work">Work</a>
+          <a href="#projects">Projects</a>
+          <a href="#experience">Experience</a>
+          <a href="#skills">Skills</a>
+          <a href="#contact">Contact</a>
+        </nav>
+        <button class="theme-toggle" type="button" aria-label="Switch to dark theme">
+          <svg class="icon-moon" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z" fill="currentColor"/></svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="12" cy="12" r="4.5" fill="currentColor"/><g stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></g></svg>
+        </button>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      </div>
     </div>
   </header>
 
   <main id="main">
-    <!-- Hero -->
     <section id="top" class="hero">
       <div class="wrap">
-        <p class="eyebrow">Full-stack engineer · Applied AI</p>
         <h1>Zeke Du Bois</h1>
-        <p class="lede">I build safe, useful AI tools for people who can't afford for them to go wrong.</p>
+        <p class="lede">Full-stack engineer. I've shipped an AI tutor to students who have no internet access.</p>
         <p class="hero-body">
           For two years I was the only engineer at Persevere, a nonprofit that teaches coding inside
-          correctional facilities in 13 states. I built its AI tutor, the moderation layer that kept it
-          on track, and the offline learning platform that 500+ students used without internet access.
+          correctional facilities in 13 states. I built its AI tutor, the system that flagged unsafe chats
+          for instructors, and the offline platform more than 500 students learned on.
         </p>
         <div class="hero-actions">
           <a class="btn btn-primary" href="#work">See my work</a>
-          <a class="btn" href="#contact">Get in touch</a>
-          <a class="btn btn-ghost" href="https://github.com/zdub0is" rel="noopener">GitHub</a>
+          <a class="btn" href="#contact">Contact</a>
+          <a class="btn" href="https://github.com/zdub0is" rel="noopener">GitHub</a>
         </div>
-        <p class="availability"><span class="dot" aria-hidden="true"></span> Open to remote full-stack, applied AI and AI trust &amp; safety roles. Based in Arizona.</p>
+        <p class="availability"><span class="dot" aria-hidden="true"></span> Looking for remote full-stack, applied AI or AI trust and safety work. Based in Arizona.</p>
       </div>
     </section>
 
-    <!-- Featured work -->
     <section id="work" class="section">
       <div class="wrap">
-        <h2 class="section-title">Featured work</h2>
+        <h2>Work at Persevere</h2>
 
         <article class="case">
-          <div class="case-head">
-            <p class="eyebrow">Persevere · 2024 – 2026</p>
-            <h3>An AI tutor with a human in the loop</h3>
-            <p class="case-summary">
-              Students in correctional facilities have no general internet, so they can't search for help when
-              they get stuck. I built an on-demand tutor on the OpenAI API, connected to the learning platform's
-              database so it knew what each student was working on.
-            </p>
-          </div>
+          <p class="meta">Applications Engineer, 2024 to 2026</p>
+          <h3>AI tutor with instructor review</h3>
+          <p class="case-summary">
+            Students in correctional facilities can't search the web when they get stuck. I built a tutor on
+            the OpenAI API and connected it to the learning platform's database, so it knew what each student
+            was working on.
+          </p>
           <div class="case-grid">
             <div>
-              <h4>The hard part: keeping it safe</h4>
-              <p>
-                I designed a moderation and jailbreak-detection layer that flagged unsafe or off-topic exchanges.
-                Instructors reviewed flags in a console where they could resolve, warn on, or edit a message.
-              </p>
+              <h4>Moderation</h4>
+              <p>A moderation and jailbreak-detection layer flagged unsafe or off-topic chats. Instructors reviewed each flag in a console and could resolve it, warn the student, or edit the message.</p>
             </div>
             <div>
-              <h4>Scale</h4>
-              <p>Served over 500 students across facilities with strict, facility-specific network rules.</p>
+              <h4>Reach</h4>
+              <p>Over 500 students, in facilities that each had their own network rules.</p>
             </div>
             <div>
               <h4>Stack</h4>
@@ -100,40 +104,38 @@
               </ul>
             </div>
           </div>
-          <p class="case-note">The codebase is private. I'm glad to walk through the design in an interview.</p>
+          <p class="case-note">The code is private, but I can walk through how it works.</p>
         </article>
 
         <div class="mini-cases">
           <article class="mini">
-            <h3>Offline freeCodeCamp for 25 facilities</h3>
-            <p>Forked and adapted freeCodeCamp, reworking its networking to meet each Department of Corrections' security rules and contract standards.</p>
+            <h3>freeCodeCamp, offline, in 25 facilities</h3>
+            <p>I forked freeCodeCamp and reworked its networking to meet each Department of Corrections' security rules and contract terms.</p>
           </article>
           <article class="mini">
             <h3>Single sign-on into Canvas</h3>
-            <p>Built a SAML identity provider so students signed into Canvas with their existing login, plus a sync that shared curated Google Drive course files without opening the internet.</p>
+            <p>I built a SAML identity provider so students used one login for Canvas, and a sync that shared chosen Google Drive course files without opening the internet.</p>
           </article>
           <article class="mini">
-            <h3>Incident response and migration</h3>
-            <p>After a security incident, traced how the intruder got in, then moved production off the compromised server to DigitalOcean with firewall-level restrictions.</p>
+            <h3>Recovering from a break-in</h3>
+            <p>After a security incident I traced how the attacker got in, then moved production to DigitalOcean behind firewall-level restrictions.</p>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- Projects -->
     <section id="projects" class="section section-alt">
       <div class="wrap">
-        <h2 class="section-title">Projects</h2>
+        <h2>Projects</h2>
         <div class="projects">
 
           <article class="project project-wide">
             <a class="project-shot" href="https://pbr-channel-packer.vercel.app" rel="noopener" tabindex="-1" aria-hidden="true">
-              <img src="assets/img/pbr-channel-packer.png" width="1440" height="900" loading="lazy"
-                   alt="">
+              <img src="assets/img/pbr-channel-packer.png" width="1440" height="900" loading="lazy" alt="">
             </a>
             <div class="project-body">
               <h3>PBR Channel Packer</h3>
-              <p>A browser tool for game artists: pack separate texture maps into Unreal, Unity or glTF layouts, check each channel, and preview the material live on a 3D model. Everything runs client-side.</p>
+              <p>A browser tool for game artists. Pack separate texture maps into Unreal, Unity or glTF layouts, check each channel, and see the material on a 3D model as you go. It all runs in the browser.</p>
               <ul class="tags"><li>React 19</li><li>TypeScript</li><li>three.js</li><li>React Three Fiber</li><li>Vite</li></ul>
               <p class="links">
                 <a href="https://pbr-channel-packer.vercel.app" rel="noopener">Live demo</a>
@@ -144,19 +146,19 @@
 
           <article class="project">
             <div class="project-body">
-              <p class="project-kicker">Teaching tool</p>
+              <p class="meta">Teaching tool</p>
               <h3>Chai Assertion Playground</h3>
-              <p>Thirteen levels for learning to write tests, with a Monaco editor that runs real Chai and Mocha in the browser. Grew out of teaching testing to my students.</p>
-              <ul class="tags"><li>React</li><li>TypeScript</li><li>Monaco</li><li>Mocha / Chai</li></ul>
+              <p>Thirteen levels for learning to write tests, with a Monaco editor that runs real Chai and Mocha in the browser.</p>
+              <ul class="tags"><li>React</li><li>TypeScript</li><li>Monaco</li><li>Mocha and Chai</li></ul>
               <p class="links"><a href="https://github.com/zdub0is/chai-lab" rel="noopener">Code</a></p>
             </div>
           </article>
 
           <article class="project">
             <div class="project-body">
-              <p class="project-kicker">In progress</p>
+              <p class="meta">In progress</p>
               <h3>ADHD Productivity App</h3>
-              <p>A self-hosted daily planner with mood and energy check-ins. A Go API on Postgres today, with a Python recommendation service planned. Decisions are written up as ADRs.</p>
+              <p>A self-hosted daily planner with mood and energy check-ins. The Go API and Postgres are working, and a Python recommendation service comes next. Design decisions are written up as ADRs.</p>
               <ul class="tags"><li>Go</li><li>PostgreSQL</li><li>Docker</li><li>Raspberry Pi</li></ul>
               <p class="links"><a href="https://github.com/zdub0is/adhd-productivity-app" rel="noopener">Code</a></p>
             </div>
@@ -164,18 +166,18 @@
 
           <article class="project">
             <div class="project-body">
-              <p class="project-kicker">In progress</p>
+              <p class="meta">In progress</p>
               <h3>Slop or Not</h3>
-              <p>A living-room party game for practicing how to spot AI-made content. The TV shows a picture, song or page, everyone votes on their phone, and each round ends with a "how to tell" tip.</p>
-              <ul class="tags"><li>Node.js</li><li>WebSockets</li><li>Vanilla JS</li></ul>
+              <p>A party game for practicing how to spot AI-made content. The TV shows a picture, song or web page, everyone votes on their phone, and each round ends with a tip on how to tell.</p>
+              <ul class="tags"><li>Node.js</li><li>WebSockets</li><li>JavaScript</li></ul>
             </div>
           </article>
 
           <article class="project">
             <div class="project-body">
-              <p class="project-kicker">Long-running hobby</p>
-              <h3>Second Life systems</h3>
-              <p>Years of building in Second Life: event-driven LSL scripts, RLV systems, linkset-data storage, and mesh and PBR material pipelines from Blender to upload.</p>
+              <p class="meta">Hobby</p>
+              <h3>Second Life scripting</h3>
+              <p>Scripts and tools for Second Life: event-driven LSL, RLV systems, linkset-data storage, and mesh and PBR material pipelines from Blender to upload.</p>
               <ul class="tags"><li>LSL</li><li>RLV</li><li>Blender</li></ul>
             </div>
           </article>
@@ -184,51 +186,49 @@
       </div>
     </section>
 
-    <!-- Experience -->
     <section id="experience" class="section">
       <div class="wrap">
-        <h2 class="section-title">Experience</h2>
+        <h2>Experience</h2>
         <ol class="timeline">
           <li>
-            <div class="tl-when">Sept 2024 – July 2026</div>
+            <div class="tl-when">Sept 2024 to July 2026</div>
             <div class="tl-what">
-              <h3>Applications Engineer <span class="tl-org">· Persevere (remote)</span></h3>
-              <p>Sole engineer. Owned architecture, development, deployment, security and incident response for every production system, plus the public WordPress site.</p>
+              <h3>Applications Engineer, <span class="tl-org">Persevere (remote)</span></h3>
+              <p>Sole engineer. I owned architecture, development, deployment, security and incident response for every production system, plus the public WordPress site.</p>
             </div>
           </li>
           <li>
-            <div class="tl-when">Jan 2024 – Sept 2024</div>
+            <div class="tl-when">Jan 2024 to Sept 2024</div>
             <div class="tl-what">
-              <h3>Instructor <span class="tl-org">· Persevere</span></h3>
-              <p>Taught full-stack web development (HTML, CSS, JavaScript, React, Node.js) to cohorts of 20, and adapted the curriculum for classrooms with no internet.</p>
+              <h3>Instructor, <span class="tl-org">Persevere</span></h3>
+              <p>Taught full-stack web development (HTML, CSS, JavaScript, React, Node.js) to classes of 20, and adapted the curriculum for rooms with no internet.</p>
             </div>
           </li>
           <li>
-            <div class="tl-when">Oct 2022 – Dec 2023</div>
+            <div class="tl-when">Oct 2022 to Dec 2023</div>
             <div class="tl-what">
-              <h3>Teaching Assistant <span class="tl-org">· Persevere</span></h3>
-              <p>Helped cohorts of 10 debug without internet or standard tools, and started building the website and internal tools in mid-2023.</p>
+              <h3>Teaching Assistant, <span class="tl-org">Persevere</span></h3>
+              <p>Helped classes of 10 debug without internet or standard tools, and started building the website and internal tools in mid-2023.</p>
             </div>
           </li>
           <li>
             <div class="tl-when">Mar 2023</div>
             <div class="tl-what">
-              <h3>Full Stack Development Certification <span class="tl-org">· freeCodeCamp</span></h3>
+              <h3>Full Stack Development Certification, <span class="tl-org">freeCodeCamp</span></h3>
             </div>
           </li>
         </ol>
       </div>
     </section>
 
-    <!-- Skills -->
     <section id="skills" class="section section-alt">
       <div class="wrap">
-        <h2 class="section-title">Skills</h2>
+        <h2>Skills</h2>
         <dl class="skills">
           <div><dt>Languages</dt><dd>JavaScript, TypeScript, Python, HTML, CSS, Go, LSL</dd></div>
           <div><dt>Frontend</dt><dd>React, Tailwind, Redux, three.js</dd></div>
           <div><dt>Backend</dt><dd>Node.js, Express, Fastify, MongoDB, PostgreSQL</dd></div>
-          <div><dt>AI and LLMs</dt><dd>OpenAI API, prompt design, content moderation, jailbreak detection, human-in-the-loop review</dd></div>
+          <div><dt>AI and LLMs</dt><dd>OpenAI API, prompt design, content moderation, jailbreak detection, human review workflows</dd></div>
           <div><dt>Infrastructure</dt><dd>Linux, Docker, Nginx, DigitalOcean, Git, WordPress</dd></div>
           <div><dt>Integrations</dt><dd>SAML single sign-on, Canvas LMS, Google Drive API</dd></div>
           <div><dt>Security</dt><dd>Incident response, forensics, firewall configuration, server hardening</dd></div>
@@ -236,11 +236,10 @@
       </div>
     </section>
 
-    <!-- Contact -->
     <section id="contact" class="section contact">
       <div class="wrap">
-        <h2 class="section-title">Let's talk</h2>
-        <p class="lede">I'm looking for my next role. The quickest way to reach me is email.</p>
+        <h2>Contact</h2>
+        <p class="contact-lede">Email is the fastest way to reach me.</p>
         <ul class="contact-links">
           <li><a class="btn btn-primary" href="mailto:az.duboiz@gmail.com">az.duboiz@gmail.com</a></li>
           <li><a class="btn" href="https://www.linkedin.com/in/zeke-d-2a15b211a/" rel="noopener">LinkedIn</a></li>
@@ -252,7 +251,7 @@
 
   <footer class="site-footer">
     <div class="wrap">
-      <p>© <span id="year">2026</span> Zeke Du Bois · Plain HTML and CSS, hosted on GitHub Pages.</p>
+      <p>© <span id="year">2026</span> Zeke Du Bois</p>
     </div>
   </footer>
 
