@@ -3,16 +3,16 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Zeke Du Bois · Full-stack engineer</title>
-  <meta name="description" content="Zeke Du Bois, full-stack engineer. Former sole engineer at Persevere, where he built an AI tutor with instructor review and an offline learning platform for 500+ students.">
+  <title>Gwendelyn Du Bois · Full-stack engineer</title>
+  <meta name="description" content="Gwendelyn Du Bois, full-stack engineer. Former sole engineer at Persevere, who built an AI tutor with instructor review and an offline learning platform for 500+ students.">
   <link rel="canonical" href="https://zdubois.dev/">
   <meta name="theme-color" content="#fbf8f7" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#141011" media="(prefers-color-scheme: dark)">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Zeke Du Bois · Full-stack engineer">
-  <meta property="og:description" content="Full-stack engineer. AI tutor, moderation and offline platforms for a nonprofit in 13 states.">
+  <meta property="og:title" content="Gwendelyn Du Bois · Full-stack engineer">
+  <meta property="og:description" content="Full-stack engineer. AI tutor, moderation and offline platforms for a nonprofit in 13 states, and open-source work on a Rust Second Life viewer.">
   <meta property="og:url" content="https://zdubois.dev/">
-  <meta property="og:image" content="https://zdubois.dev/assets/img/pbr-channel-packer.png">
+  <meta property="og:image" content="https://zdubois.dev/assets/img/aurora-ribbon.png">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
   <script>
@@ -27,7 +27,7 @@
   {
     "@context": "https://schema.org",
     "@type": "Person",
-    "name": "Zeke Du Bois",
+    "name": "Gwendelyn Du Bois",
     "jobTitle": "Full-stack engineer",
     "url": "https://zdubois.dev/",
     "sameAs": ["https://github.com/zdub0is", "https://www.linkedin.com/in/zeke-d-2a15b211a/"]
@@ -39,7 +39,7 @@
 
   <header class="site-header">
     <div class="wrap header-inner">
-      <a class="brand" href="#top">Zeke Du Bois</a>
+      <a class="brand" href="#top">Gwendelyn Du Bois</a>
       <div class="header-tools">
         <nav id="site-nav" class="site-nav" aria-label="Main">
           <a href="#work">Work</a>
@@ -60,7 +60,7 @@
   <main id="main">
     <section id="top" class="hero">
       <div class="wrap">
-        <h1>Zeke Du Bois</h1>
+        <h1>Gwendelyn Du Bois</h1>
         <p class="lede">Full-stack engineer. I've shipped an AI tutor to students who have no internet access.</p>
         <p class="hero-body">
           For two years I was the only engineer at Persevere, a nonprofit that teaches coding inside
@@ -129,6 +129,30 @@
         <h2>Projects</h2>
         <div class="projects">
 
+          <article class="project project-wide project-feature">
+            <div class="project-shot project-shot-plain">
+              <img src="assets/img/aurora-ribbon.png" width="1200" height="508" loading="lazy"
+                   alt="Before and after: a chain particle drawn as a row of dashes, then as one continuous chain">
+            </div>
+            <div class="project-body">
+              <p class="meta">Open source contributor</p>
+              <h3>Aurora Viewer</h3>
+              <p>A modern Second Life viewer written in Rust, with a Vulkan renderer. Four of my fixes are merged into the main project. Each one matches how the original Second Life viewer behaves and comes with tests.</p>
+              <ul class="contrib">
+                <li><strong>RLVa folder locks.</strong> Items worn through a link in a locked folder now stay locked, backed by a new suite of over 400 lines of tests.</li>
+                <li><strong>Emoji from remote desktops.</strong> Rejoined emoji that Chrome Remote Desktop sends as two key presses, and stopped some emoji drawing twice in chat.</li>
+                <li><strong>Ribbon particles.</strong> Leashes and chains draw as one line instead of dashes, by fixing the texture mapping in the particle shader.</li>
+                <li><strong>Script preprocessor.</strong> <code>#include &lt;folder/file&gt;</code> keeps working when a header defines a macro with the folder's name.</li>
+              </ul>
+              <p class="contrib-next">Next: selecting other avatars' attachments in the Edit window, read-only, on a branch of my fork.</p>
+              <ul class="tags"><li>Rust</li><li>WGSL shaders</li><li>egui</li><li>winit</li><li>RLVa</li></ul>
+              <p class="links">
+                <a href="https://github.com/Aurora-Viewer/Aurora-Viewer/commits?author=zdub0is" rel="noopener">My merged commits</a>
+                <a href="https://github.com/Aurora-Viewer/Aurora-Viewer" rel="noopener">Project</a>
+              </p>
+            </div>
+          </article>
+
           <article class="project project-wide">
             <a class="project-shot" href="https://pbr-channel-packer.vercel.app" rel="noopener" tabindex="-1" aria-hidden="true">
               <img src="assets/img/pbr-channel-packer.png" width="1440" height="900" loading="lazy" alt="">
@@ -151,16 +175,6 @@
               <p>Thirteen levels for learning to write tests, with a Monaco editor that runs real Chai and Mocha in the browser.</p>
               <ul class="tags"><li>React</li><li>TypeScript</li><li>Monaco</li><li>Mocha and Chai</li></ul>
               <p class="links"><a href="https://github.com/zdub0is/chai-lab" rel="noopener">Code</a></p>
-            </div>
-          </article>
-
-          <article class="project">
-            <div class="project-body">
-              <p class="meta">In progress</p>
-              <h3>ADHD Productivity App</h3>
-              <p>A self-hosted daily planner with mood and energy check-ins. The Go API and Postgres are working, and a Python recommendation service comes next. Design decisions are written up as ADRs.</p>
-              <ul class="tags"><li>Go</li><li>PostgreSQL</li><li>Docker</li><li>Raspberry Pi</li></ul>
-              <p class="links"><a href="https://github.com/zdub0is/adhd-productivity-app" rel="noopener">Code</a></p>
             </div>
           </article>
 
@@ -225,9 +239,9 @@
       <div class="wrap">
         <h2>Skills</h2>
         <dl class="skills">
-          <div><dt>Languages</dt><dd>JavaScript, TypeScript, Python, HTML, CSS, Go, LSL</dd></div>
-          <div><dt>Frontend</dt><dd>React, Tailwind, Redux, three.js</dd></div>
-          <div><dt>Backend</dt><dd>Node.js, Express, Fastify, MongoDB, PostgreSQL</dd></div>
+          <div><dt>Languages</dt><dd>JavaScript, TypeScript, Python, Rust, HTML, CSS, LSL</dd></div>
+          <div><dt>Frontend</dt><dd>React, Tailwind, Redux, three.js, egui</dd></div>
+          <div><dt>Backend</dt><dd>Node.js, Express, Fastify, MongoDB</dd></div>
           <div><dt>AI and LLMs</dt><dd>OpenAI API, prompt design, content moderation, jailbreak detection, human review workflows</dd></div>
           <div><dt>Infrastructure</dt><dd>Linux, Docker, Nginx, DigitalOcean, Git, WordPress</dd></div>
           <div><dt>Integrations</dt><dd>SAML single sign-on, Canvas LMS, Google Drive API</dd></div>
@@ -251,7 +265,7 @@
 
   <footer class="site-footer">
     <div class="wrap">
-      <p>© <span id="year">2026</span> Zeke Du Bois</p>
+      <p>© <span id="year">2026</span> Gwendelyn Du Bois</p>
     </div>
   </footer>
 

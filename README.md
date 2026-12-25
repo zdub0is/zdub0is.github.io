@@ -1,6 +1,6 @@
 # zdubois.dev
 
-Zeke Du Bois's portfolio site. Plain HTML, CSS and a few lines of JavaScript, so there's no build step: what's in the repo is what GitHub Pages serves.
+Gwendelyn Du Bois's portfolio site. Plain HTML, CSS and a few lines of JavaScript, so there's no build step: what's in the repo is what GitHub Pages serves.
 
 - `index.html`: the whole site, one page with sections.
 - `assets/css/site.css`: styles. Light and dark themes follow the visitor's system setting, and the header button lets them pick one.
